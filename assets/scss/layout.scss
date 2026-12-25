@@ -5,7 +5,7 @@ body
 	/* Only really seems to be visible due to rendering bugs in Firefox Preview on Android. */
 	/* Oh well */
 	background: #25252A;
-	background: url("/images/main/background.jpg") black;
+	background: url("../images/main/background.jpg") black;
 	background-size: cover;
    	background-attachment: fixed;
 
@@ -35,7 +35,7 @@ body {
 	Can't make out the loss in detail anyways.
 	*/
 	body {
-		background: url("/images/main/background-small.jpg") black;
+		background: url("../images/main/background-small.jpg") black;
 		background-size: cover;
 		background-attachment: fixed;
 	}
